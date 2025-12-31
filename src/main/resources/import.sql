@@ -1,0 +1,3 @@
+INSERT INTO product (id, name, price, description) VALUES (nextval('product_seq'), 'Laptop', 1200.50, 'Powerful laptop for all your needs');
+INSERT INTO product (id, name, price, description) VALUES (nextval('product_seq'), 'Mouse', 25.00, 'Ergonomic wireless mouse');
+INSERT INTO product (id, name, price, description) VALUES (nextval('product_seq'), 'Keyboard', 75.99, 'Mechanical keyboard with RGB lighting');
